@@ -1,0 +1,5 @@
+{
+  "name": "React Three Fiber Overlapping Boxes",
+  "description": "A visually appealing web application that renders two interactive, partially overlapping 3D boxes using React Three Fiber and Tailwind CSS. Users can interact with the boxes by hovering, clicking, and rotating the scene.",
+  "requestFramePermissions": []
+}
